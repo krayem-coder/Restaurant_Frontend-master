@@ -1,0 +1,44 @@
+.table-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.table-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.table-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.table-info {
+  padding: 10px;
+}
+
+.table-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.table-info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.available {
+  color: green;
+  font-weight: bold;
+}
+
+.occupied {
+  color: red;
+  font-weight: bold;
+}

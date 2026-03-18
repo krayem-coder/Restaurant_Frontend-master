@@ -1,0 +1,49 @@
+.cards-container {
+    display: flex;
+    /* enable flex layout */
+    flex-wrap: wrap;
+    /* wrap cards to next row if not enough space */
+    gap: 20px;
+    /* space between cards */
+    justify-content: center;
+    /* center the cards horizontally */
+    align-items: flex-start;
+    /* align cards at the top */
+    padding: 20px;
+    /* optional padding around container */
+}
+
+.cards-container>* {
+    flex: 0 1 200px;
+    /* each card takes up ~200px width, can shrink/grow */
+    box-sizing: border-box;
+    /* include padding/border in width */
+}
+
+h1 {
+    text-align: center;
+    /* center the title */
+    font-size: 2.5rem;
+    /* larger font size */
+    margin: 20px 0;
+    /* spacing above and below */
+    color: #333;
+    /* dark gray color */
+    font-weight: 700;
+    /* bold font */
+    letter-spacing: 1px;
+    /* spacing between letters */
+}
+
+/* Optional: add a subtle underline effect */
+h1::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #4CAF50;
+    /* green underline */
+    margin: 10px auto 0 auto;
+    /* center underline under title */
+    border-radius: 2px;
+}

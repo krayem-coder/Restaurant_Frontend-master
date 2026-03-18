@@ -1,0 +1,35 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 11px;
+    padding: 22px 20px;
+    background-color: #3e5b79;
+    /* dark blue-grey */
+    color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-family: Arial, sans-serif;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 500;
+    transition: color 0.2s, transform 0.2s;
+}
+
+nav a:last-child {
+    margin-right: 0;
+}
+
+nav a:hover {
+    color: #1abc9c;
+    /* bright green */
+    transform: scale(1.05);
+}
+
+nav a.active {
+    color: #1abc9c;
+    font-weight: bold;
+}
